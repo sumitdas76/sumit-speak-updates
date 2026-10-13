@@ -12,12 +12,6 @@
       "note": "Improves recognition accuracy.",
       "hf_repo": "Systran/faster-whisper-small.en"
     },
-    "speech-accurate": {
-      "version": "1",
-      "size_mb": 1600,
-      "note": "Improves recognition accuracy.",
-      "hf_repo": "mobiuslabsgmbh/faster-whisper-large-v3-turbo"
-    },
     "grammar": {
       "version": "1",
       "size_mb": 1500,
